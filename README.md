@@ -83,9 +83,9 @@ Connecting applications to backend services and deployment platforms.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jandr003&show_icons=true&theme=radical&hide_border=true&title_color=ff4da6&icon_color=ff4da6" height="170" alt="GitHub statistics">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jandr003&theme=radical" height="180" alt="GitHub statistics">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jandr003&layout=compact&theme=radical&hide_border=true&title_color=ff4da6" height="170" alt="Most used languages">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jandr003&layout=compact&theme=radical&hide_border=true&title_color=ff4da6" height="180" alt="Most used languages">
 
 <br><br>
 
