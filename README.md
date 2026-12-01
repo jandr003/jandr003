@@ -22,40 +22,21 @@ I build web and mobile projects with a focus on clear interfaces and reliable fu
 
 ### What I Do
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 #### Web Development
 
 Responsive websites and web applications built with modern frontend tools.
-
-</td>
-<td width="50%" valign="top">
 
 #### Mobile Development
 
 Android and cross-platform applications focused on practical features and smooth user experiences.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 #### UI/UX Design
 
 Clear interfaces and user flows designed with usability in mind.
 
-</td>
-<td width="50%" valign="top">
-
 #### Backend Integration
 
 Connecting applications to backend services and deployment platforms.
-
-</td>
-</tr>
-</table>
 
 ### Technology
 
@@ -83,13 +64,13 @@ Connecting applications to backend services and deployment platforms.
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jandr003&theme=github_dark&title_color=00D9A6&text_color=C9D1D9&bg_color=0D1117&border_color=30363D&icon_color=00D9A6&chart_color=00D9A6" height="180" alt="GitHub statistics">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jandr003&theme=github_dark&bg_color=00000000&border_color=00000000&title_color=00D9A6&text_color=C9D1D9&icon_color=00D9A6&chart_color=00D9A6" height="180" alt="GitHub statistics">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jandr003&theme=github_dark&title_color=00D9A6&text_color=C9D1D9&bg_color=0D1117&border_color=30363D&icon_color=00D9A6&chart_color=00D9A6" height="180" alt="Languages by repository">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jandr003&theme=github_dark&bg_color=00000000&border_color=00000000&title_color=00D9A6&text_color=C9D1D9&icon_color=00D9A6&chart_color=00D9A6" height="180" alt="Languages by repository">
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jandr003&background=0D1117&border=30363D&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&currStreakNum=C9D1D9&sideNums=00D9A6&sideLabels=8B949E&dates=8B949E&hide_border=false" alt="GitHub contribution streak">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jandr003&background=00000000&border=00000000&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&currStreakNum=C9D1D9&sideNums=00D9A6&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub contribution streak">
 
 </div>
 
