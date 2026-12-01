@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/jandr003/jandr003/main/jandr003-profile.png?v=3" width="100%" alt="John Andrew banner">
+<img src="https://raw.githubusercontent.com/jandr003/jandr003/main/jandr003-profile.png" width="100%" alt="John Andrew banner">
 
 # John Andrew
 
@@ -10,17 +10,14 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/Profile_Views-28-00D9A6?style=for-the-badge&labelColor=21262D&logo=eye&logoColor=white" alt="28 profile views">
-
-<img src="https://img.shields.io/badge/Public_Repositories-8-7B61FF?style=for-the-badge&labelColor=21262D&logo=github&logoColor=white" alt="8 public repositories">
-
-<img src="https://img.shields.io/badge/Commits_This_Month-614-FF4DA6?style=for-the-badge&labelColor=21262D&logo=git&logoColor=white" alt="614 commits this month">
+<img src="https://komarev.com/ghpvc/?username=jandr003&label=Profile%20Views&color=00D9A6&style=for-the-badge" alt="Profile views">
+<img src="https://img.shields.io/github/public-repos/jandr003?label=Public%20Repositories&color=7B61FF&style=for-the-badge" alt="Public repositories">
 
 </div>
 
 ### About Me
 
-I build web and mobile projects with a focus on clear interfaces and reliable functionality. I enjoy taking rough ideas and turning them into products people can actually use.
+I build web and mobile projects with a focus on clear interfaces and reliable functionality. I enjoy taking an idea from an early sketch to something people can use.
 
 ### What I Do
 
@@ -30,31 +27,30 @@ I build web and mobile projects with a focus on clear interfaces and reliable fu
 
 #### Web Development
 
-Responsive websites and web applications built with modern frontend tools, clean layouts, and accessible interactions.
+Responsive websites and web applications built with modern frontend tools.
 
 </td>
 <td width="50%" valign="top">
 
 #### Mobile Development
 
-Android and cross-platform applications focused on practical features, smooth flows, and reliable performance.
+Android and cross-platform applications focused on practical features and smooth user experiences.
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
 #### UI/UX Design
 
-Simple and organized interfaces designed around real user needs, clear navigation, and consistent visual structure.
+Clear interfaces and user flows designed with usability in mind.
 
 </td>
 <td width="50%" valign="top">
 
 #### Backend Integration
 
-Connecting applications to backend services, structured data, and deployment platforms.
+Connecting applications to backend services and deployment platforms.
 
 </td>
 </tr>
@@ -64,23 +60,23 @@ Connecting applications to backend services, structured data, and deployment pla
 
 #### Languages
 
-<img src="https://skillicons.dev/icons?i=html,css,js,dart,java" alt="HTML CSS JavaScript Dart Java">
+<img src="https://skillicons.dev/icons?i=html,css,js,dart,java" alt="HTML, CSS, JavaScript, Dart, and Java">
 
 #### Frameworks & Libraries
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,flutter" alt="Next.js React Tailwind CSS Flutter">
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,flutter" alt="Next.js, React, Tailwind CSS, and Flutter">
 
 #### Backend & Deployment
 
-<img src="https://skillicons.dev/icons?i=firebase,netlify,vercel" alt="Firebase Netlify Vercel">
+<img src="https://skillicons.dev/icons?i=firebase,netlify,vercel" alt="Firebase, Netlify, and Vercel">
 
 #### Development Tools
 
-<img src="https://skillicons.dev/icons?i=androidstudio,figma,github,vscode,git" alt="Android Studio Figma GitHub VS Code Git">
+<img src="https://skillicons.dev/icons?i=androidstudio,figma,github,vscode,git" alt="Android Studio, Figma, GitHub, VS Code, and Git">
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=canva,claude,openai,jinja" alt="Canva Claude OpenAI Jinja">
+<img src="https://skillicons.dev/icons?i=canva,claude,openai,jinja" alt="Canva, Claude, Codex, and Jinja">
 
 ### GitHub Activity
 
@@ -92,7 +88,7 @@ Connecting applications to backend services, structured data, and deployment pla
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jandr003&theme=radical&hide_border=true&ring=ff4da6&fire=ff4da6&currStreakLabel=ff4da6" alt="Contribution streak">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jandr003&theme=radical&hide_border=true&ring=ff4da6&fire=ff4da6&currStreakLabel=ff4da6" alt="GitHub contribution streak">
 
 </div>
 
