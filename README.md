@@ -22,17 +22,48 @@ I build web and mobile projects with a focus on clear interfaces and reliable fu
 
 ### What I Do
 
-🌐 **Web Development**  
-Responsive websites and web apps built with JavaScript, React, Next.js, and Tailwind CSS.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-📱 **Mobile Development**  
-Android and cross-platform apps developed with Dart, Flutter, and Java.
+#### 01 · Web Development
 
-🎨 **UI/UX Design**  
-User flows and interfaces designed in Figma, with attention to clarity and usability.
+Responsive websites and web applications built with modern frontend frameworks.
 
-⚙️ **Backend & Deployment**  
-Firebase integrations, Jinja templates, and deployments through Netlify or Vercel.
+**Stack:** JavaScript · React · Next.js · Tailwind CSS
+
+</td>
+<td width="50%" valign="top">
+
+#### 02 · Mobile Development
+
+Android and cross-platform apps designed around practical features and smooth user flows.
+
+**Stack:** Java · Dart · Flutter · Android Studio
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 03 · UI/UX Design
+
+Clear user flows and polished interfaces, with usability guiding each design decision.
+
+**Tools:** Figma · Canva
+
+</td>
+<td width="50%" valign="top">
+
+#### 04 · Backend & Deployment
+
+Application integrations and deployment workflows for reliable, maintainable projects.
+
+**Tools:** Firebase · Jinja · Netlify · Vercel
+
+</td>
+</tr>
+</table>
 
 ### Technology
 
