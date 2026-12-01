@@ -1,0 +1,69 @@
+name: Update monthly commit count
+
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-count:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Count this month's public commits
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs");
+
+          const now = new Date();
+          const start = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1))
+            .toISOString().slice(0, 10);
+          const end = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 0))
+            .toISOString().slice(0, 10);
+
+          const query = new URLSearchParams({
+            q: `author:jandr003 committer-date:${start}..${end}`
+          });
+
+          fetch(`https://api.github.com/search/commits?${query}`, {
+            headers: {
+              Accept: "application/vnd.github+json",
+              Authorization: `Bearer ${process.env.GH_TOKEN}`,
+              "X-GitHub-Api-Version": "2022-11-28"
+            }
+          })
+            .then(async response => {
+              if (!response.ok) throw new Error(`GitHub API error: ${response.status}`);
+              const data = await response.json();
+
+              fs.mkdirSync("stats", { recursive: true });
+              fs.writeFileSync(
+                "stats/monthly-commits.json",
+                JSON.stringify({
+                  commitsThisMonth: data.total_count,
+                  updatedAt: new Date().toISOString()
+                }, null, 2) + "\n"
+              );
+            })
+            .catch(error => {
+              console.error(error);
+              process.exit(1);
+            });
+          NODE
+
+      - name: Save updated count
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats/monthly-commits.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update monthly commit count"
+            git push
+          fi
