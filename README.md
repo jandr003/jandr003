@@ -22,46 +22,14 @@ I build web and mobile projects with a focus on clear interfaces and reliable fu
 
 ### What I Do
 
-<table>
+<table cellpadding="16" cellspacing="0">
 <tr>
-<td width="50%" valign="top">
-
-#### 01 · Web Development
-
-Responsive websites and web applications built with modern frontend frameworks.
-
-**Stack:** JavaScript · React · Next.js · Tailwind CSS
-
-</td>
-<td width="50%" valign="top">
-
-#### 02 · Mobile Development
-
-Android and cross-platform apps designed around practical features and smooth user flows.
-
-**Stack:** Java · Dart · Flutter · Android Studio
-
-</td>
+<td width="50%" valign="top"><strong>01 · Web Development</strong><br><br>Responsive websites and web applications built with modern frontend frameworks.<br><br><strong>Stack:</strong> JavaScript · React · Next.js · Tailwind CSS</td>
+<td width="50%" valign="top"><strong>02 · Mobile Development</strong><br><br>Android and cross-platform apps designed around practical features and smooth user flows.<br><br><strong>Stack:</strong> Java · Dart · Flutter · Android Studio</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-#### 03 · UI/UX Design
-
-Clear user flows and polished interfaces, with usability guiding each design decision.
-
-**Tools:** Figma · Canva
-
-</td>
-<td width="50%" valign="top">
-
-#### 04 · Backend & Deployment
-
-Application integrations and deployment workflows for reliable, maintainable projects.
-
-**Tools:** Firebase · Jinja · Netlify · Vercel
-
-</td>
+<td width="50%" valign="top"><strong>03 · UI/UX Design</strong><br><br>Clear user flows and polished interfaces, with usability guiding each design decision.<br><br><strong>Tools:</strong> Figma · Canva</td>
+<td width="50%" valign="top"><strong>04 · Backend & Deployment</strong><br><br>Application integrations and deployment workflows for reliable, maintainable projects.<br><br><strong>Tools:</strong> Firebase · Jinja · Netlify · Vercel</td>
 </tr>
 </table>
 
