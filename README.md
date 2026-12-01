@@ -18,7 +18,7 @@
 
 ### About Me
 
-I build web and mobile projects with a focus on clear interfaces and reliable functionality. I enjoy taking an idea from an early sketch to something people can use.
+I develop web and mobile applications, with a focus on intuitive interfaces and dependable functionality. I enjoy taking projects from early concepts through implementation, paying attention to how the design and features work together. Each project gives me an opportunity to solve practical problems and continue growing as a developer.
 
 ### What I Do
 
