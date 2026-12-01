@@ -6,7 +6,7 @@
 
 ### Web & Mobile Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00D9A6&center=true&vCenter=true&width=650&lines=Building+web+and+mobile+projects;Designing+clear+user+experiences;Turning+ideas+into+working+products" alt="Typing animation">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00D9A6&center=true&vCenter=true&width=700&lines=Building+useful+web+and+mobile+apps;Designing+clear+user+experiences;Turning+ideas+into+working+products" alt="Typing animation">
 
 <br>
 
@@ -83,13 +83,13 @@ Connecting applications to backend services and deployment platforms.
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jandr003&theme=github_dark" height="180" alt="GitHub statistics">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jandr003&theme=github_dark&title_color=00D9A6&text_color=C9D1D9&bg_color=0D1117&border_color=30363D&icon_color=00D9A6&chart_color=00D9A6" height="180" alt="GitHub statistics">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jandr003&layout=compact&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=1F6FEB&hide_border=false" height="180" alt="Most used languages">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jandr003&theme=github_dark&title_color=00D9A6&text_color=C9D1D9&bg_color=0D1117&border_color=30363D&icon_color=00D9A6&chart_color=00D9A6" height="180" alt="Languages by repository">
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jandr003&background=0D1117&border=1F6FEB&ring=58A6FF&fire=79C0FF&currStreakLabel=58A6FF&currStreakNum=C9D1D9&sideNums=79C0FF&sideLabels=8B949E&dates=8B949E&hide_border=false" alt="GitHub contribution streak">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jandr003&background=0D1117&border=30363D&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&currStreakNum=C9D1D9&sideNums=00D9A6&sideLabels=8B949E&dates=8B949E&hide_border=false" alt="GitHub contribution streak">
 
 </div>
 
