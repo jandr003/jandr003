@@ -83,13 +83,13 @@ Connecting applications to backend services and deployment platforms.
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jandr003&theme=radical" height="180" alt="GitHub statistics">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jandr003&theme=github_dark" height="180" alt="GitHub statistics">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jandr003&layout=compact&theme=radical&hide_border=true&title_color=ff4da6" height="180" alt="Most used languages">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jandr003&layout=compact&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=1F6FEB&hide_border=false" height="180" alt="Most used languages">
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jandr003&theme=radical&hide_border=true&ring=ff4da6&fire=ff4da6&currStreakLabel=ff4da6" alt="GitHub contribution streak">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jandr003&background=0D1117&border=1F6FEB&ring=58A6FF&fire=79C0FF&currStreakLabel=58A6FF&currStreakNum=C9D1D9&sideNums=79C0FF&sideLabels=8B949E&dates=8B949E&hide_border=false" alt="GitHub contribution streak">
 
 </div>
 
