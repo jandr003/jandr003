@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/jandr003/jandr003/main/jandr003-profile.png" width="100%" alt="John Andrew banner">
+<img src="https://raw.githubusercontent.com/jandr003/jandr003/main/jandr003-profile.png?v=3" width="100%" alt="John Andrew banner">
 
 # John Andrew
 
@@ -11,7 +11,8 @@
 <br>
 
 <img src="https://komarev.com/ghpvc/?username=jandr003&label=Profile%20Views&color=00D9A6&style=for-the-badge" alt="Profile views">
-<img src="https://img.shields.io/github/public-repos/jandr003?label=Public%20Repositories&color=7B61FF&style=for-the-badge" alt="Public repositories">
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjandr003&query=%24.public_repos&label=Public%20Repositories&color=7B61FF&style=for-the-badge" alt="Public repositories">
+<img src="https://img.shields.io/badge/Commits_This_Month-1-FF4DA6?style=for-the-badge" alt="1 commit this month">
 
 </div>
 
