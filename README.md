@@ -12,7 +12,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=jandr003&label=Profile%20Views&color=00D9A6&style=for-the-badge" alt="Profile views">
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjandr003&query=%24.public_repos&label=Public%20Repositories&color=7B61FF&style=for-the-badge" alt="Public repositories">
-<img src="https://img.shields.io/badge/Commits_This_Month-1-FF4DA6?style=for-the-badge" alt="1 commit this month">
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjandr003%2Fjandr003%2Fmain%2Fstats%2Fmonthly-commits.json&query=%24.commitsThisMonth&label=Commits%20This%20Month&color=FF4DA6&style=for-the-badge" alt="Commits this month">
 
 </div>
 
