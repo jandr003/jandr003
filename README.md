@@ -18,7 +18,7 @@
 
 ### About Me
 
-I develop web and mobile applications, with a focus on intuitive interfaces and dependable functionality. I enjoy taking projects from early concepts through implementation, paying attention to how the design and features work together. Each project gives me an opportunity to solve practical problems and continue growing as a developer.
+I'm a developer with an interest in web and mobile development. I work on both the frontend and backend, focusing on how an application looks, works, and functions. I enjoy building new features, solving problems, and finding ways to improve my work. I continue to learn and gain experience through the projects I work on.
 
 ### What I Do
 
