@@ -65,7 +65,7 @@ I'm a developer with an interest in web and mobile development. I work on both t
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jandr003&background=00000000&border=00000000&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&currStreakNum=C9D1D9&sideNums=00D9A6&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub contribution streak">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jandr003&timezone=Asia%2FManila&background=00000000&border=00000000&ring=00D9A6&fire=00D9A6&currStreakLabel=00D9A6&currStreakNum=C9D1D9&sideNums=00D9A6&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub contribution streak">
 
 </div>
 
